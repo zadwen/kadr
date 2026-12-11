@@ -1,0 +1,7 @@
+{
+  "appId": "app.kadr.streaming",
+  "appName": "KADR",
+  "webDir": "dist",
+  "ios": { "contentInset": "never", "backgroundColor": "#0e0c0b" },
+  "android": { "backgroundColor": "#0e0c0b", "allowMixedContent": false }
+}

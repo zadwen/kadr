@@ -1,0 +1,422 @@
+{
+  "titles": [
+    {
+      "id": "tears-of-steel",
+      "title": "Tears of Steel",
+      "titleAr": "دموع الفولاذ",
+      "category": "movie",
+      "year": 2012,
+      "genre": "Sci-fi",
+      "genreAr": "خيال علمي",
+      "description": "In a future Amsterdam overrun by machines, a small resistance recreates a moment from the past to stop a robot uprising.",
+      "descriptionAr": "في أمستردام المستقبل التي اجتاحتها الآلات، تعيد مجموعة مقاومة صغيرة تمثيل لحظة من الماضي لوقف تمرّد الروبوتات.",
+      "duration": "12 min",
+      "durationAr": "١٢ دقيقة",
+      "poster": "/art/tears-of-steel.webp",
+      "backdrop": "/art/tears-of-steel-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Tears of Steel",
+          "titleAr": "دموع الفولاذ",
+          "src": "https://video.blender.org/object-storage/web_videos/8533ea43-4271-4a57-9694-e9d0b35e1aa1-720.mp4",
+          "duration": 734,
+          "captions": [
+            {
+              "src": "/captions/tears-of-steel-ar.vtt",
+              "lang": "ar",
+              "label": "العربية"
+            },
+            {
+              "src": "/captions/tears-of-steel-en.vtt",
+              "lang": "en",
+              "label": "English"
+            }
+          ]
+        }
+      ],
+      "credit": "Ian Hubert · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/tears-of-steel/",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "sintel",
+      "title": "Sintel",
+      "titleAr": "سينتل",
+      "category": "movie",
+      "year": 2010,
+      "genre": "Fantasy",
+      "genreAr": "فانتازيا",
+      "description": "A young warrior crosses frozen mountains to find the dragon she once rescued.",
+      "descriptionAr": "تعبر محاربة شابة الجبال المتجمّدة بحثًا عن التنين الذي أنقذته ذات يوم.",
+      "duration": "15 min",
+      "durationAr": "١٥ دقيقة",
+      "poster": "/art/sintel.webp",
+      "backdrop": "/art/sintel-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Sintel",
+          "titleAr": "سينتل",
+          "src": "https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-720.mp4",
+          "duration": 888,
+          "captions": [
+            {
+              "src": "/captions/sintel-ar.vtt",
+              "lang": "ar",
+              "label": "العربية"
+            },
+            {
+              "src": "/captions/sintel-en.vtt",
+              "lang": "en",
+              "label": "English"
+            }
+          ]
+        }
+      ],
+      "credit": "Colin Levy · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/sintel/",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "spring",
+      "title": "Spring",
+      "titleAr": "الربيع",
+      "category": "movie",
+      "year": 2019,
+      "genre": "Adventure",
+      "genreAr": "مغامرة",
+      "description": "High in the mountains, a young shepherd and her dog confront ancient spirits to turn the season.",
+      "descriptionAr": "في أعالي الجبال، تواجه راعية شابة وكلبها أرواحًا قديمة كي يبدأ فصل الربيع.",
+      "duration": "8 min",
+      "durationAr": "٨ دقائق",
+      "poster": "/art/spring.webp",
+      "backdrop": "/art/spring-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Spring",
+          "titleAr": "الربيع",
+          "src": "https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-720.mp4",
+          "duration": 464
+        }
+      ],
+      "credit": "Andy Goralczyk · Blender Animation Studio",
+      "creditUrl": "https://studio.blender.org/projects/spring/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rating": "PG"
+    },
+    {
+      "id": "sprite-fright",
+      "title": "Sprite Fright",
+      "titleAr": "رعب الغابة",
+      "category": "movie",
+      "year": 2021,
+      "genre": "Horror comedy",
+      "genreAr": "رعب كوميدي",
+      "description": "A group of teenagers wanders into an isolated forest and discovers that its tiny mushroom creatures can look after themselves.",
+      "descriptionAr": "تتوه مجموعة من المراهقين في غابة منعزلة، وتكتشف أن مخلوقاتها الفطرية الصغيرة تعرف كيف تدافع عن نفسها.",
+      "duration": "11 min",
+      "durationAr": "١١ دقيقة",
+      "poster": "/art/sprite-fright.webp",
+      "backdrop": "/art/sprite-fright-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Sprite Fright",
+          "titleAr": "رعب الغابة",
+          "src": "https://video.blender.org/object-storage/web_videos/a69d68a5-a0e0-4a80-9d66-49f093c97aaf-720.mp4",
+          "duration": 630,
+          "captions": [
+            {
+              "src": "/captions/sprite-fright-ar.vtt",
+              "lang": "ar",
+              "label": "العربية"
+            },
+            {
+              "src": "/captions/sprite-fright-en.vtt",
+              "lang": "en",
+              "label": "English"
+            }
+          ]
+        }
+      ],
+      "credit": "Matthew Luhn & Hjalti Hjalmarsson · Blender Studio",
+      "creditUrl": "https://studio.blender.org/projects/sprite-fright/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rating": "PG-13"
+    },
+    {
+      "id": "pioneer-one",
+      "title": "Pioneer One",
+      "titleAr": "بايونير ون",
+      "category": "series",
+      "year": 2010,
+      "genre": "Sci-fi drama",
+      "genreAr": "دراما وخيال علمي",
+      "description": "After a spacecraft crashes in Canada, investigators find a survivor in a Soviet spacesuit and a note that could rewrite the history of Mars.",
+      "descriptionAr": "بعد تحطّم مركبة فضائية في كندا، يعثر المحقّقون على ناجٍ يرتدي بدلة فضاء سوفيتية ورسالة قد تعيد كتابة تاريخ المريخ.",
+      "duration": "6 episodes",
+      "durationAr": "٦ حلقات",
+      "poster": "/art/pioneer-one.webp",
+      "backdrop": "/art/pioneer-one-wide.webp",
+      "episodes": [
+        {
+          "id": "ep-1",
+          "title": "Earthfall",
+          "titleAr": "السقوط على الأرض",
+          "src": "https://archive.org/download/pioneer.one.season1.720p.x264-vodo/Pioneer.One.SEASON1.720p.x264-VODO/Pioneer.One.S01E01.720p.x264-VODO.mp4",
+          "duration": 1896
+        },
+        {
+          "id": "ep-2",
+          "title": "The Man from Mars",
+          "titleAr": "الرجل القادم من المريخ",
+          "src": "https://archive.org/download/pioneer.one.season1.720p.x264-vodo/Pioneer.One.SEASON1.720p.x264-VODO/Pioneer.One.S01E02.720p.x264-VODO.mp4",
+          "duration": 2322
+        },
+        {
+          "id": "ep-3",
+          "title": "Alone in the Night",
+          "titleAr": "وحيدًا في الليل",
+          "src": "https://archive.org/download/pioneer.one.season1.720p.x264-vodo/Pioneer.One.SEASON1.720p.x264-VODO/Pioneer.One.S01E03.720p.x264-VODO.mp4",
+          "duration": 1906
+        },
+        {
+          "id": "ep-4",
+          "title": "Triangular Diplomacy",
+          "titleAr": "دبلوماسية ثلاثية",
+          "src": "https://archive.org/download/pioneer.one.season1.720p.x264-vodo/Pioneer.One.SEASON1.720p.x264-VODO/Pioneer.One.S01E04.720p.x264-VODO.mp4",
+          "duration": 2057
+        },
+        {
+          "id": "ep-5",
+          "title": "Sea Change",
+          "titleAr": "تحوّل جذري",
+          "src": "https://archive.org/download/pioneer.one.season1.720p.x264-vodo/Pioneer.One.SEASON1.720p.x264-VODO/Pioneer.One.S01E05.720p.x264-VODO.mp4",
+          "duration": 2416
+        },
+        {
+          "id": "ep-6",
+          "title": "War of the World",
+          "titleAr": "حرب العالم",
+          "src": "https://archive.org/download/pioneer.one.season1.720p.x264-vodo/Pioneer.One.S01E06.720p.x264-VODO/Pioneer.One.S01E06.720p.x264-VODO.mp4",
+          "duration": 2675
+        }
+      ],
+      "credit": "Josh Bernhard & Bracey Smith · The Pioneer One Team",
+      "creditUrl": "https://archive.org/details/pioneer.one.season1.720p.x264-vodo",
+      "license": "CC BY-NC-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    {
+      "id": "caminandes",
+      "title": "Caminandes",
+      "titleAr": "كامينانديس",
+      "category": "series",
+      "year": 2013,
+      "genre": "Animated comedy",
+      "genreAr": "كوميديا رسوم متحركة",
+      "description": "Koro, an exceptionally stubborn llama, struggles with roads, fences and one precious berry in the Patagonian wilderness.",
+      "descriptionAr": "في براري باتاغونيا، يتحدّى كورو، حيوان اللاما العنيد، الطرق والأسوار من أجل حبّة توت ثمينة.",
+      "duration": "3 episodes",
+      "durationAr": "٣ حلقات",
+      "poster": "/art/caminandes.webp",
+      "backdrop": "/art/caminandes-wide.webp",
+      "episodes": [
+        {
+          "id": "ep-1",
+          "title": "Llama Drama",
+          "titleAr": "مأزق اللاما",
+          "src": "/media/caminandes-1.mp4",
+          "duration": 90
+        },
+        {
+          "id": "ep-2",
+          "title": "Gran Dillama",
+          "titleAr": "المعضلة الكبرى",
+          "src": "https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-720.mp4",
+          "duration": 146
+        },
+        {
+          "id": "ep-3",
+          "title": "Llamigos",
+          "titleAr": "أصدقاء اللاما",
+          "src": "https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-720.mp4",
+          "duration": 150
+        }
+      ],
+      "credit": "Pablo Vazquez · Blender Studio",
+      "creditUrl": "https://studio.blender.org/projects/caminandes-2/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "kobutori",
+      "title": "Kobutori",
+      "titleAr": "كوبوتوري",
+      "category": "anime",
+      "year": 1929,
+      "genre": "Folklore",
+      "genreAr": "حكايات شعبية",
+      "description": "A chance encounter with dancing mountain ogres changes the fortunes of two old men in this early Japanese animated folktale.",
+      "descriptionAr": "لقاء عابر مع غيلان ترقص في الجبال يغيّر مصير رجلين مسنّين في هذه الحكاية اليابانية المبكرة من أفلام الرسوم المتحركة.",
+      "duration": "10 min",
+      "durationAr": "١٠ دقائق",
+      "poster": "/art/kobutori.webp",
+      "backdrop": "/art/kobutori-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Kobutori",
+          "titleAr": "كوبوتوري",
+          "src": "/media/kobutori.mp4",
+          "duration": 625
+        }
+      ],
+      "credit": "Chūzō Aoji & Yasuji Murata · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Kobu-tori_Jiisan_(1929).webm",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "taro-train",
+      "title": "Taro’s Train",
+      "titleAr": "قطار تارو",
+      "category": "anime",
+      "year": 1929,
+      "genre": "Classic anime",
+      "genreAr": "أنمي كلاسيكي",
+      "description": "Taro imagines himself as a train conductor in charge of a carriage full of rowdy animals.",
+      "descriptionAr": "يتخيّل تارو أنه محصّل قطار يتولّى أمر عربة تعجّ بالحيوانات المشاغبة.",
+      "duration": "15 min",
+      "durationAr": "١٥ دقيقة",
+      "poster": "/art/taro-train.webp",
+      "backdrop": "/art/taro-train-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Taro’s Train",
+          "titleAr": "قطار تارو",
+          "src": "/media/taro-train.mp4",
+          "duration": 926
+        }
+      ],
+      "credit": "Yasuji Murata · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tar%C3%B4-san_no_kisha_(1929).webm",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "cosmos-laundromat",
+      "title": "Cosmos Laundromat",
+      "titleAr": "مغسلة الكون",
+      "category": "movie",
+      "year": 2015,
+      "genre": "Surreal fantasy",
+      "genreAr": "فانتازيا سريالية",
+      "description": "A stranger offers Franck the sheep an escape from his lonely island, opening the door to a series of impossible worlds.",
+      "descriptionAr": "يعرض غريب على الخروف فرانك أن يهرب من جزيرته الموحشة، فيفتح أمامه بابًا إلى عوالم لا تخطر على البال.",
+      "duration": "12 min",
+      "durationAr": "١٢ دقيقة",
+      "poster": "/art/cosmos-laundromat.webp",
+      "backdrop": "/art/cosmos-laundromat-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "First Cycle",
+          "titleAr": "الدورة الأولى",
+          "src": "https://video.blender.org/object-storage/web_videos/f507dfdc-e73e-45a4-9778-d758cbe1ce96-720.mp4",
+          "duration": 730
+        }
+      ],
+      "credit": "Mathieu Auvray · Blender Institute",
+      "creditUrl": "https://studio.blender.org/projects/cosmos-laundromat/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "sherlock-jr",
+      "title": "Sherlock Jr.",
+      "titleAr": "شيرلوك جونيور",
+      "category": "movie",
+      "year": 1924,
+      "genre": "Silent comedy",
+      "genreAr": "كوميديا صامتة",
+      "description": "A movie projectionist dreams his way into the film on screen, where he gets the chance to become a detective and solve a theft.",
+      "descriptionAr": "يحلم عامل عرض سينمائي بأنه يدخل إلى الفيلم المعروض، ويحظى بفرصة أن يصبح محقّقًا ويحلّ لغز سرقة.",
+      "duration": "44 min",
+      "durationAr": "٤٤ دقيقة",
+      "poster": "/art/sherlock-jr.webp",
+      "backdrop": "/art/sherlock-jr-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Sherlock Jr.",
+          "titleAr": "شيرلوك جونيور",
+          "src": "/media/sherlock-jr.mp4",
+          "duration": 2646
+        }
+      ],
+      "credit": "Buster Keaton · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  ],
+  "featured": [
+    "tears-of-steel",
+    "sintel",
+    "spring",
+    "sprite-fright"
+  ],
+  "sections": [
+    {
+      "id": "editors-picks",
+      "title": "Editor’s Picks",
+      "titleAr": "اختيارات المحرّرين",
+      "ids": [
+        "spring",
+        "sintel",
+        "kobutori",
+        "pioneer-one",
+        "sprite-fright",
+        "sherlock-jr"
+      ]
+    },
+    {
+      "id": "series",
+      "title": "Series to Start",
+      "titleAr": "مسلسلات تستحق المشاهدة",
+      "ids": [
+        "pioneer-one",
+        "caminandes"
+      ]
+    },
+    {
+      "id": "anime-classics",
+      "title": "Classic Anime",
+      "titleAr": "أنمي كلاسيكي",
+      "ids": [
+        "kobutori",
+        "taro-train"
+      ]
+    },
+    {
+      "id": "short-films",
+      "title": "Short Films",
+      "titleAr": "أفلام قصيرة",
+      "ids": [
+        "tears-of-steel",
+        "sprite-fright",
+        "cosmos-laundromat",
+        "spring",
+        "sintel"
+      ]
+    }
+  ]
+}

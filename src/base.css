@@ -1,0 +1,5 @@
+html { background: #101010; color-scheme: dark; }
+.initial-status { display: grid; min-height: 85vh; place-content: center; gap: 1rem; color: #f4eee5; font: 600 1rem system-ui, sans-serif; text-align: center; }
+.initial-status button { background: #f5b653; color: #171411; border: 0; border-radius: .65rem; padding: .75rem 1rem; font: inherit; cursor: pointer; }
+.app-notice { position: fixed; z-index: 50; bottom: calc(1.5rem + env(safe-area-inset-bottom)); inset-inline-end: 1.5rem; max-width: min(22rem, 80vw); background: #25211c; color: #fff2df; border: 1px solid #f5b65365; padding: .8rem 1.2rem; border-radius: .7rem; box-shadow: 0 8px 30px #0008; font: 600 .9rem system-ui, sans-serif; }
+@media (max-width: 760px) { .app-notice { bottom: calc(5.5rem + env(safe-area-inset-bottom)); } }
