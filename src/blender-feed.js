@@ -37,14 +37,22 @@ export async function fetchOpenMovies(base) {
   const options = { timeout: 3500 };
   const index = await fetchCatalogJson(`${BLENDER_ORIGIN}/api/v1/video-playlists/${playlist}/videos?count=50`, options);
   if (!Array.isArray(index?.data)) throw new Error('Invalid Blender playlist response');
+  const sourceKey = (url) => url.replace(/-\d+\.mp4$/, '.mp4');
   const entries = base.titles.flatMap((title) => title.episodes).map((episode) => episode.src);
   const candidates = index.data.map((item) => item.video).filter((video) =>
     uuidPattern.test(video?.uuid) && !entries.some((src) => src.includes(video.uuid))
       && typeof video.name === 'string' && !video.name.startsWith('Big Buck Bunny 60fps'));
   const results = await Promise.allSettled(candidates.slice(0, 10).map(({ uuid }) =>
     fetchCatalogJson(`${BLENDER_ORIGIN}/api/v1/videos/${uuid}`, options).then(openMovieRecord)));
-  const titles = results.flatMap((result) =>
-    result.status === 'fulfilled' && result.value ? [result.value] : []);
+  const knownSources = new Set(entries.map(sourceKey));
+  const titles = results.flatMap((result) => {
+    const title = result.status === 'fulfilled' && result.value;
+    if (!title) return [];
+    const key = sourceKey(title.episodes[0].src);
+    if (knownSources.has(key)) return [];
+    knownSources.add(key);
+    return [title];
+  });
   if (results.length && results.every((result) => result.status === 'rejected')) {
     throw new Error('Blender video details unavailable');
   }
