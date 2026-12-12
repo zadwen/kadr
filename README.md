@@ -27,7 +27,7 @@ npx cap open ios
 
 For iOS, open the generated Swift Package Manager project in Xcode on macOS. Select a simulator or configure your signing team for a device build. The project targets iOS and iPadOS 16 or later. The app includes its own privacy manifest for on-device preferences.
 
-The private GitHub repository includes a manually triggered **Build unsigned iOS IPA** workflow. It compiles for physical iOS devices and uploads `KADR-unsigned.ipa` as an Actions artifact. Supply an optional release tag to attach the same file to a GitHub prerelease. Device installation requires Apple signing and provisioning for the device or TestFlight distribution.
+The GitHub repository includes a manually triggered **Build unsigned iOS IPA** workflow. It compiles for physical iOS devices and uploads `KADR-unsigned.ipa` as an Actions artifact. Supply an optional release tag to attach the same file to a GitHub prerelease. Device installation requires Apple signing and provisioning for the device or TestFlight distribution.
 
 For Android, run `npx cap open android` after synchronization. Use JDK 21 and Android SDK 36 to assemble the debug APK with `cd android && ./gradlew :app:assembleDebug`. The app targets Android 7.0 or later with a current Android System WebView. Native builds bundle the catalog, artwork, local media and caption assets. Both platforms use HTTPS for remote streams.
 
