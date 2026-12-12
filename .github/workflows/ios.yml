@@ -47,7 +47,7 @@ jobs:
           app="$RUNNER_TEMP/kadr-build/Build/Products/Release-iphoneos/App.app"
           cmp public/data/catalog.json "$app/public/data/catalog.json"
           test -f "$app/PrivacyInfo.xcprivacy"
-          lipo -verify_arch arm64 "$app/App"
+          lipo "$app/App" -verify_arch arm64
           mkdir -p "$RUNNER_TEMP/kadr-package/Payload"
           ditto "$app" "$RUNNER_TEMP/kadr-package/Payload/App.app"
           ditto -c -k --keepParent "$RUNNER_TEMP/kadr-package/Payload" "$RUNNER_TEMP/KADR-unsigned.ipa"
