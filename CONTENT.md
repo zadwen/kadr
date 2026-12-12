@@ -34,3 +34,41 @@ The bundled copies use fast-start MP4 for mobile playback. Public-domain terms a
 ## KADR artwork
 
 The featured *Tears of Steel* backdrop is an original AI-generated editorial illustration inspired by the film's setting. The title's portrait artwork comes from Blender Studio. Other artworks use rights-holder imagery or frames from the credited editions. The two cropped *Pioneer One* images are provided under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+## Additional movies
+
+| Title | Credit and source | License |
+| --- | --- | --- |
+| Singularity | Andy Goralczyk, Blender Foundation, [official video](https://video.blender.org/w/4pSeQCu9XXz9wWMh5gTNMf), [project terms](https://studio.blender.org/projects/singularity/pages/licensing/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Wing It! | Rik Schutte, Blender Foundation, [official video](https://video.blender.org/w/pkDDcE7HiLU3UTGmRV1nJG), [project terms](https://studio.blender.org/projects/wing-it/pages/licensing/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Charge | Hjalti Hjálmarsson, Blender Foundation, [official video](https://video.blender.org/w/1AKMruUNPJQQQ4bvtHYVZQ), [project terms](https://studio.blender.org/terms-and-conditions/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Coffee Run | Hjalti Hjálmarsson, Blender Foundation, [official video](https://video.blender.org/w/xymLD6rkpHNug3fzzMyhmZ), [project terms](https://studio.blender.org/projects/coffee-run/pages/licensing/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Hero | Daniel Martínez Lara, Blender Foundation, [official video](https://video.blender.org/w/8KerEHuf8qyGtCVoAoEdzQ), [project terms](https://studio.blender.org/terms-and-conditions/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Glass Half | Beorn Leonard, Blender Foundation, [official video](https://video.blender.org/w/dnayqfMS4PAE9pSZ3kyVUb), [project terms](https://studio.blender.org/projects/glass-half/pages/licensing/) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| Big Buck Bunny | Sacha Goedegebure, Blender Foundation / www.bigbuckbunny.org, [official video](https://video.blender.org/w/pAQiVCgv2CsLg79KKXUoMw), [project terms](https://peach.blender.org/about/) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| Elephants Dream | Bassam Kurdali, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org, [official video](https://video.blender.org/w/rhMeBiBURa2KgsAfkC6kda), [project terms](https://orange.blender.org/press/) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
+| A Trip to the Moon | Georges Méliès, [Wikimedia Commons master](https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+
+The Blender MP4s are official distributions and retain their original credits. Poster and backdrop files are cropped and resized authorized stills or frames. The official video listing labels *Singularity* as Attribution–ShareAlike. Its Studio artwork is available under CC BY 4.0.
+
+KADR's *A Trip to the Moon* is a complete silent H.264 adaptation of the Wikimedia Commons picture. The adaptation resizes the original and omits the edition's audio track.
+
+## Additional feature films
+
+| Title | Source and artwork |
+| --- | --- |
+| The General (1926) | Buster Keaton and Clyde Bruckman, [archival film](https://commons.wikimedia.org/wiki/File:The_General_(1926).webm), [United Artists poster](https://commons.wikimedia.org/wiki/File:The_General_(1926)_-_Movie_Poster.png), [railroad scene](https://commons.wikimedia.org/wiki/File:Buster_Keaton_drives_a_two-man,_railroad_handcar_in_The_General.jpg) |
+| Nosferatu (1922) | F. W. Murnau and Prana Film, [archive edition with 1947 English intertitles](https://commons.wikimedia.org/wiki/File:Nosferatu_(1922,_English_titles_1947).webm), [Count Orlok portrait](https://commons.wikimedia.org/wiki/File:Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_(1922).jpg), [doorway frame](https://commons.wikimedia.org/wiki/File:Nosferatu_Doorway_Frame.webp) |
+
+The playback copies preserve the cited pictures and omit any added soundtrack. Both are silent H.264 transcodes. The cited Commons records document U.S. public-domain status. Consult the edition records for territorial terms.
+
+## Additional Japanese archival anime
+
+The playback copies below preserve the complete picture of their cited editions and are silent H.264 transcodes. Artwork uses stills from these editions.
+
+| Title | Film and archival records | Edition |
+| --- | --- | --- |
+| The Dull Sword (1917) | Jun’ichi Kōuchi, [Wikimedia Commons public-domain film record](https://commons.wikimedia.org/wiki/File:Kouichi_Jun%27ichi_-_Namakura_Gatana_%281917%29_-_4-minute_restored_version.webm), [National Film Archive of Japan](https://animation.filmarchives.jp/en/works/view/100183) | The surviving four-minute restoration. |
+| The Blossom Man (1928) | Yasuji Murata, [Wikimedia Commons public-domain film record](https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_The_Blossom_Man_%281928%29.ogv), [National Film Archive of Japan](https://animation.filmarchives.jp/en/works/view/43689) | The surviving shorter Sakura Graph release. |
+| The Donkey (1930) | Yasuji Murata, [Wikimedia Commons public-domain film record](https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_The_Donkey_%281930%29.ogv), [National Film Archive of Japan](https://animation.filmarchives.jp/en/works/view/5432) | The complete surviving archival edition. |
+| Two Worlds (1929) | Yasuji Murata, [Wikimedia Commons public-domain film record](https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_Two_Worlds_%281929%29.ogv), [National Film Archive of Japan](https://animation.filmarchives.jp/en/works/view/86947) | The surviving silent archival print. |

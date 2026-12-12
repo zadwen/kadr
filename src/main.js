@@ -53,7 +53,7 @@ async function getCatalog() {
     const timeout = new AbortController();
     const timer = setTimeout(() => timeout.abort(), 6500);
     try {
-      const response = await fetch(url, { signal: timeout.signal });
+      const response = await fetch(url, { cache: 'no-cache', signal: timeout.signal });
       if (!response.ok) throw new Error('Catalog unavailable');
       const incoming = normalizeCatalog(await response.json());
       if (!incoming.titles.length) throw new Error('Catalog is empty');

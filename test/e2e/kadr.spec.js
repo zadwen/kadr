@@ -87,3 +87,20 @@ test('selects Arabic WebVTT and opens the next real episode', async ({ page }) =
   await player.getByRole('button', { name: 'Next episode' }).click();
   await expect.poll(() => player.locator('video').getAttribute('src')).not.toEqual(first);
 });
+
+test('movie and anime tabs show the complete expanded catalog', async ({ page }) => {
+  const response = await page.request.get('/api/catalog');
+  const catalog = await response.json();
+  await page.goto('/');
+  for (const [tab, category, minimum] of [['movies', 'movie', 14], ['anime', 'anime', 6]]) {
+    const titles = catalog.titles.filter((title) => title.category === category);
+    expect(titles.length).toBeGreaterThanOrEqual(minimum);
+    await nav(page, tab).click();
+    await expect(page.locator('#main-content .poster-card')).toHaveCount(titles.length);
+    const lastTitle = titles.at(-1);
+    await page.locator(`#main-content [data-id="${lastTitle.id}"]`).click();
+    await expect(page.locator('#detail-title')).toHaveText(lastTitle.title);
+    await page.locator('#title-detail [data-action="close-detail"]').click();
+    await expect(page.locator('#title-detail')).toHaveCount(0);
+  }
+});

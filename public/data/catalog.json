@@ -366,13 +366,433 @@
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "the-general",
+      "title": "The General",
+      "titleAr": "الجنرال",
+      "category": "movie",
+      "year": 1926,
+      "genre": "Silent comedy",
+      "genreAr": "كوميديا صامتة",
+      "description": "When soldiers steal his locomotive with his sweetheart aboard, a railway engineer sets out on a cross-country chase.",
+      "descriptionAr": "حين يستولي جنود على قاطرته وعلى متنها حبيبته، ينطلق مهندس سكك حديدية في مطاردة عبر البلاد.",
+      "duration": "76 min",
+      "durationAr": "٧٦ دقيقة",
+      "poster": "/art/the-general.webp",
+      "backdrop": "/art/the-general-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "The General",
+          "titleAr": "الجنرال",
+          "src": "/media/the-general.mp4",
+          "duration": 4552
+        }
+      ],
+      "credit": "Buster Keaton & Clyde Bruckman · United Artists",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:The_General_(1926).webm",
+      "license": "Public domain (US)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "nosferatu",
+      "title": "Nosferatu",
+      "titleAr": "نوسفيراتو",
+      "category": "movie",
+      "year": 1922,
+      "genre": "Silent horror",
+      "genreAr": "رعب صامت",
+      "description": "A young clerk visits a remote castle to close a real-estate deal and discovers the terrible secret of Count Orlok. This silent edition has English intertitles.",
+      "descriptionAr": "يزور موظف شاب قلعة نائية لإتمام صفقة عقارية ويكتشف سرّ الكونت أورلوك المروّع. تحتوي هذه النسخة الصامتة على بطاقات حوار بالإنجليزية.",
+      "duration": "84 min",
+      "durationAr": "٨٤ دقيقة",
+      "poster": "/art/nosferatu.webp",
+      "backdrop": "/art/nosferatu-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Nosferatu",
+          "titleAr": "نوسفيراتو",
+          "src": "/media/nosferatu.mp4",
+          "duration": 5060
+        }
+      ],
+      "credit": "F. W. Murnau · Prana Film",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922,_English_titles_1947).webm",
+      "license": "Public domain (US)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "singularity",
+      "title": "Singularity",
+      "titleAr": "التفرّد",
+      "category": "movie",
+      "year": 2026,
+      "genre": "Space adventure",
+      "genreAr": "مغامرة فضائية",
+      "description": "A small space creature searching for a new home finds refuge among a luminous group in the young universe.",
+      "descriptionAr": "يبحث مخلوق فضائي صغير عن موطن جديد، فيجد ملاذًا بين مخلوقات مضيئة في الكون الفتيّ.",
+      "duration": "7 min",
+      "durationAr": "٧ دقائق",
+      "poster": "/art/singularity.webp",
+      "backdrop": "/art/singularity-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Singularity",
+          "titleAr": "التفرّد",
+          "src": "https://video.blender.org/object-storage/web_videos/f91fd74e-a81f-48ec-b92b-c9504ac46e31-1080.mp4",
+          "duration": 391
+        }
+      ],
+      "credit": "Andy Goralczyk · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/singularity/",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "wing-it",
+      "title": "Wing It!",
+      "titleAr": "مغامرة الإقلاع",
+      "category": "movie",
+      "year": 2023,
+      "genre": "Animated comedy",
+      "genreAr": "كوميديا رسوم متحرّكة",
+      "description": "A cautious engineer and an eager would-be pilot accidentally launch themselves into the sky in an out-of-control shuttle.",
+      "descriptionAr": "يُطلق مهندس حذر وطيّار طموح نفسيهما عن طريق الخطأ إلى السماء في مركبة خرجت عن السيطرة.",
+      "duration": "4 min",
+      "durationAr": "٤ دقائق",
+      "poster": "/art/wing-it.webp",
+      "backdrop": "/art/wing-it-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Wing It!",
+          "titleAr": "مغامرة الإقلاع",
+          "src": "https://video.blender.org/object-storage/web_videos/1be4c93c-1fd2-498d-adc7-50126823033e-480.mp4",
+          "duration": 238
+        }
+      ],
+      "credit": "Rik Schutte · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/wing-it/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "charge",
+      "title": "Charge",
+      "titleAr": "الشحنة",
+      "category": "movie",
+      "year": 2022,
+      "genre": "Sci-fi action",
+      "genreAr": "خيال علمي وأكشن",
+      "description": "In a city short on power, an older man searching for a battery finds himself cornered by a factory security robot.",
+      "descriptionAr": "في مدينة تعاني من نقص الطاقة، يحاصر روبوت حراسة رجلًا مسنًّا تسلّل إلى مصنع بحثًا عن بطارية.",
+      "duration": "4 min",
+      "durationAr": "٤ دقائق",
+      "poster": "/art/charge.webp",
+      "backdrop": "/art/charge-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Charge",
+          "titleAr": "الشحنة",
+          "src": "https://video.blender.org/object-storage/web_videos/70528f27-fd51-479f-8146-abb5a7a81fff-720.mp4",
+          "duration": 263
+        }
+      ],
+      "credit": "Hjalti Hjálmarsson · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/charge/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "coffee-run",
+      "title": "Coffee Run",
+      "titleAr": "سباق القهوة",
+      "category": "movie",
+      "year": 2020,
+      "genre": "Romantic drama",
+      "genreAr": "دراما رومانسية",
+      "description": "Coffee keeps a young woman moving as familiar places bring back memories of a past relationship.",
+      "descriptionAr": "تواصل شابّة طريقها مدفوعة بالقهوة فيما تعيد إليها الأماكن المألوفة ذكريات علاقة سابقة.",
+      "duration": "3 min",
+      "durationAr": "٣ دقائق",
+      "poster": "/art/coffee-run.webp",
+      "backdrop": "/art/coffee-run-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Coffee Run",
+          "titleAr": "سباق القهوة",
+          "src": "https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-720.mp4",
+          "duration": 184
+        }
+      ],
+      "credit": "Hjalti Hjálmarsson · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/coffee-run/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hero",
+      "title": "Hero",
+      "titleAr": "البطل",
+      "category": "movie",
+      "year": 2018,
+      "genre": "Fantasy adventure",
+      "genreAr": "مغامرة خيالية",
+      "description": "A hand-drawn fantasy short set in a bustling world of wandering fighters and mysterious powers.",
+      "descriptionAr": "فيلم خيالي قصير مرسوم يدويًا، تدور أحداثه في عالم صاخب يجوبُه مقاتلون وتملؤه قوى غامضة.",
+      "duration": "4 min",
+      "durationAr": "٤ دقائق",
+      "poster": "/art/hero.webp",
+      "backdrop": "/art/hero-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Hero",
+          "titleAr": "البطل",
+          "src": "https://video.blender.org/object-storage/web_videos/6c79205c-bd3a-42b5-a8a2-ce7a2a166154-536.mp4",
+          "duration": 237
+        }
+      ],
+      "credit": "Daniel Martínez Lara · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/hero/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "glass-half",
+      "title": "Glass Half",
+      "titleAr": "نصف الكأس",
+      "category": "movie",
+      "year": 2015,
+      "genre": "Animated comedy",
+      "genreAr": "كوميديا رسوم متحرّكة",
+      "description": "Two opinionated art lovers turn a quiet gallery visit into a running argument over every piece they see.",
+      "descriptionAr": "يحوّل عاشقان للفن زيارة هادئة إلى معرض إلى جدال متواصل حول كل لوحة يشاهدانها.",
+      "duration": "3 min",
+      "durationAr": "٣ دقائق",
+      "poster": "/art/glass-half.webp",
+      "backdrop": "/art/glass-half-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Glass Half",
+          "titleAr": "نصف الكأس",
+          "src": "https://video.blender.org/object-storage/web_videos/64222c8a-c4c7-4b3b-9850-7fb2078edcf6-720.mp4",
+          "duration": 193
+        }
+      ],
+      "credit": "Beorn Leonard · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/glass-half/",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "big-buck-bunny",
+      "title": "Big Buck Bunny",
+      "titleAr": "الأرنب العملاق",
+      "category": "movie",
+      "year": 2008,
+      "genre": "Family comedy",
+      "genreAr": "كوميديا عائلية",
+      "description": "A gentle giant rabbit decides to teach three woodland bullies a lesson after they ruin a sunny day.",
+      "descriptionAr": "يقرّر أرنب عملاق طيّب القلب تلقين ثلاثة مشاغبين في الغابة درسًا بعدما أفسدوا عليه يومًا مشمسًا.",
+      "duration": "10 min",
+      "durationAr": "١٠ دقائق",
+      "poster": "/art/big-buck-bunny.webp",
+      "backdrop": "/art/big-buck-bunny-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Big Buck Bunny",
+          "titleAr": "الأرنب العملاق",
+          "src": "https://video.blender.org/object-storage/web_videos/bf1f3fb5-b119-4f9f-9930-8e20e892b898-720.mp4",
+          "duration": 596
+        }
+      ],
+      "credit": "Sacha Goedegebure · Blender Foundation",
+      "creditUrl": "https://studio.blender.org/projects/big-buck-bunny/",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "elephants-dream",
+      "title": "Elephants Dream",
+      "titleAr": "حلم الفيلة",
+      "category": "movie",
+      "year": 2006,
+      "genre": "Science fantasy",
+      "genreAr": "فانتازيا علمية",
+      "description": "An older guide leads the curious Emo through a vast machine whose strange rules become harder to trust.",
+      "descriptionAr": "يقود مرشد مسنّ الشاب الفضولي إيمو في آلة هائلة، لكن قواعدها الغريبة تثير شكوكه مع كل خطوة.",
+      "duration": "11 min",
+      "durationAr": "١١ دقيقة",
+      "poster": "/art/elephants-dream.webp",
+      "backdrop": "/art/elephants-dream-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Elephants Dream",
+          "titleAr": "حلم الفيلة",
+          "src": "https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-720.mp4",
+          "duration": 654
+        }
+      ],
+      "credit": "Bassam Kurdali · Blender Foundation / Netherlands Media Art Institute",
+      "creditUrl": "https://studio.blender.org/projects/elephants-dream/",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    {
+      "id": "a-trip-to-the-moon",
+      "title": "A Trip to the Moon",
+      "titleAr": "رحلة إلى القمر",
+      "category": "movie",
+      "year": 1902,
+      "genre": "Pioneering sci-fi",
+      "genreAr": "خيال علمي كلاسيكي",
+      "description": "A group of astronomers travels to the Moon in a capsule launched by a cannon, discovering a world of wonders and hazards.",
+      "descriptionAr": "ينطلق فريق من علماء الفلك نحو القمر داخل كبسولة يقذفها مدفع، ليكتشفوا عالمًا مليئًا بالعجائب والأخطار.",
+      "duration": "13 min",
+      "durationAr": "١٣ دقيقة",
+      "poster": "/art/a-trip-to-the-moon.webp",
+      "backdrop": "/art/a-trip-to-the-moon-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "A Trip to the Moon",
+          "titleAr": "رحلة إلى القمر",
+          "src": "/media/a-trip-to-the-moon.mp4",
+          "duration": 766
+        }
+      ],
+      "credit": "Georges Méliès",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "dull-sword",
+      "title": "The Dull Sword",
+      "titleAr": "السيف الكليل",
+      "category": "anime",
+      "year": 1917,
+      "genre": "Samurai comedy",
+      "genreAr": "كوميديا ساموراي",
+      "description": "A boastful samurai buys a new sword and goes looking for a chance to try it. This surviving restoration is among the earliest Japanese animated films.",
+      "descriptionAr": "يشتري ساموراي متباهٍ سيفًا جديدًا ويبحث عن فرصة لتجربته. هذه النسخة المرممة من أقدم أفلام الأنمي اليابانية الباقية.",
+      "duration": "4 min",
+      "durationAr": "٤ دقائق",
+      "poster": "/art/dull-sword.webp",
+      "backdrop": "/art/dull-sword-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "The Dull Sword",
+          "titleAr": "السيف الكليل",
+          "src": "/media/dull-sword.mp4",
+          "duration": 259
+        }
+      ],
+      "credit": "Jun’ichi Kōuchi · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Kouichi_Jun%27ichi_-_Namakura_Gatana_%281917%29_-_4-minute_restored_version.webm",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "blossom-man",
+      "title": "The Blossom Man",
+      "titleAr": "الرجل الذي يُزهِر الأشجار",
+      "category": "anime",
+      "year": 1928,
+      "genre": "Folklore",
+      "genreAr": "حكايات شعبية",
+      "description": "A kind elderly man discovers how to bring dead trees back into bloom, but his jealous neighbor wants the secret for himself.",
+      "descriptionAr": "يكتشف رجل مسنّ طيّب كيف يعيد الحياة إلى الأشجار اليابسة ويجعلها تزهر، لكن جاره الحسود يريد الاستئثار بالسرّ.",
+      "duration": "5 min",
+      "durationAr": "٥ دقائق",
+      "poster": "/art/blossom-man.webp",
+      "backdrop": "/art/blossom-man-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "The Blossom Man",
+          "titleAr": "الرجل الذي يُزهِر الأشجار",
+          "src": "/media/blossom-man.mp4",
+          "duration": 327
+        }
+      ],
+      "credit": "Yasuji Murata · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_The_Blossom_Man_%281928%29.ogv",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "the-donkey",
+      "title": "The Donkey",
+      "titleAr": "الحمار",
+      "category": "anime",
+      "year": 1930,
+      "genre": "Family fable",
+      "genreAr": "حكاية عائلية",
+      "description": "A father and son take their donkey to market and get conflicting advice from almost everyone they meet along the way.",
+      "descriptionAr": "يأخذ أب وابنه حمارهما إلى السوق، وفي الطريق يتلقّيان نصائح متناقضة من كل من يصادفانه تقريبًا.",
+      "duration": "14 min",
+      "durationAr": "١٤ دقيقة",
+      "poster": "/art/the-donkey.webp",
+      "backdrop": "/art/the-donkey-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "The Donkey",
+          "titleAr": "الحمار",
+          "src": "/media/the-donkey.mp4",
+          "duration": 851
+        }
+      ],
+      "credit": "Yasuji Murata · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_The_Donkey_%281930%29.ogv",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "two-worlds",
+      "title": "Two Worlds",
+      "titleAr": "عالمان",
+      "category": "anime",
+      "year": 1929,
+      "genre": "Family fable",
+      "genreAr": "حكاية عائلية",
+      "description": "As winter approaches, a family of industrious ants and their carefree neighbors must face the consequences of how they spent the summer.",
+      "descriptionAr": "مع اقتراب الشتاء، تواجه عائلة مجتهدة من النمل وجيرانها اللاهون نتائج الطريقة التي قضوا بها الصيف.",
+      "duration": "17 min",
+      "durationAr": "١٧ دقيقة",
+      "poster": "/art/two-worlds.webp",
+      "backdrop": "/art/two-worlds-wide.webp",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Two Worlds",
+          "titleAr": "عالمان",
+          "src": "/media/two-worlds.mp4",
+          "duration": 1002
+        }
+      ],
+      "credit": "Yasuji Murata · Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_Two_Worlds_%281929%29.ogv",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   ],
   "featured": [
     "tears-of-steel",
     "sintel",
     "spring",
-    "sprite-fright"
+    "wing-it"
   ],
   "sections": [
     {
@@ -398,12 +818,26 @@
       ]
     },
     {
+      "id": "feature-films",
+      "title": "Feature Films",
+      "titleAr": "أفلام طويلة",
+      "ids": [
+        "the-general",
+        "nosferatu",
+        "sherlock-jr"
+      ]
+    },
+    {
       "id": "anime-classics",
       "title": "Classic Anime",
       "titleAr": "أنمي كلاسيكي",
       "ids": [
+        "dull-sword",
         "kobutori",
-        "taro-train"
+        "blossom-man",
+        "taro-train",
+        "the-donkey",
+        "two-worlds"
       ]
     },
     {
@@ -411,11 +845,15 @@
       "title": "Short Films",
       "titleAr": "أفلام قصيرة",
       "ids": [
-        "tears-of-steel",
+        "charge",
+        "wing-it",
+        "a-trip-to-the-moon",
+        "sintel",
+        "big-buck-bunny",
+        "singularity",
+        "coffee-run",
         "sprite-fright",
-        "cosmos-laundromat",
-        "spring",
-        "sintel"
+        "tears-of-steel"
       ]
     }
   ]
