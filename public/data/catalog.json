@@ -786,6 +786,60 @@
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Yasuji_Murata-_Two_Worlds_%281929%29.ogv",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "agent-327",
+      "title": "Agent 327: Operation Barbershop",
+      "titleAr": "العميل 327: عملية صالون الحلاقة",
+      "category": "movie",
+      "genre": "Spy comedy",
+      "genreAr": "كوميديا تجسّس",
+      "year": 2017,
+      "duration": "4 min",
+      "poster": "https://video.blender.org/lazy-static/thumbnails/264ff760-803e-430e-8d81-15648e904183.jpg",
+      "backdrop": "https://video.blender.org/lazy-static/thumbnails/264ff760-803e-430e-8d81-15648e904183.jpg",
+      "description": "A secret agent follows a suspicious lead into a quiet barbershop.",
+      "descriptionAr": "يتتبّع عميل سرّي خيطًا مريبًا يقوده إلى صالون حلاقة هادئ.",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "Agent 327: Operation Barbershop",
+          "titleAr": "العميل 327: عملية صالون الحلاقة",
+          "duration": 231,
+          "src": "https://video.blender.org/object-storage/web_videos/264ff760-803e-430e-8d81-15648e904183-720.mp4"
+        }
+      ],
+      "credit": "Colin Levy & Hjalti Hjálmarsson · Blender Studio",
+      "creditUrl": "https://video.blender.org/w/5JoZUZzbUdpNqGXpd5QJ5T",
+      "license": "CC BY-ND",
+      "licenseUrl": "https://studio.blender.org/blog/agent-327-film-file-released-as-cc-by-nd/"
+    },
+    {
+      "id": "daily-dweebs",
+      "title": "The Daily Dweebs",
+      "titleAr": "مغامرات دويبز اليومية",
+      "category": "movie",
+      "genre": "Animated comedy",
+      "genreAr": "كوميديا رسوم متحركة",
+      "year": 2017,
+      "duration": "1 min",
+      "poster": "https://video.blender.org/lazy-static/thumbnails/7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1.jpg",
+      "backdrop": "https://video.blender.org/lazy-static/thumbnails/7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1.jpg",
+      "description": "An excitable dog finds that ordinary life can be an emotional roller coaster.",
+      "descriptionAr": "يكتشف كلب سريع الحماس أن يومًا عاديًا قد يحمل الكثير من المفاجآت.",
+      "episodes": [
+        {
+          "id": "film",
+          "title": "The Daily Dweebs",
+          "titleAr": "مغامرات دويبز اليومية",
+          "duration": 60,
+          "src": "https://video.blender.org/object-storage/web_videos/7b2eff2a-35f2-4403-9d88-d0dd6e4b5ba1-720.mp4"
+        }
+      ],
+      "credit": "Blender Foundation",
+      "creditUrl": "https://video.blender.org/w/gdfAeNysimipmpo7AbgaTp",
+      "license": "Creative Commons Attribution",
+      "licenseUrl": "https://studio.blender.org/films/"
     }
   ],
   "featured": [
@@ -853,7 +907,9 @@
         "singularity",
         "coffee-run",
         "sprite-fright",
-        "tears-of-steel"
+        "tears-of-steel",
+        "agent-327",
+        "daily-dweebs"
       ]
     }
   ]

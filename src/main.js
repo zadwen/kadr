@@ -1,6 +1,8 @@
 import { Capacitor } from '@capacitor/core';
 import { App } from '@capacitor/app';
 import { Preferences } from '@capacitor/preferences';
+import { fetchOpenMovies } from './blender-feed.js';
+import { CATALOG_REFRESH_MS, combineCatalogs, fetchCatalogFeed } from './catalog-feed.js';
 import { EMPTY_CATALOG, normalizeCatalog, selectEpisode } from './catalog.js';
 import { readViewer, routeFromHash, storageKey, updateProgress } from './state.js';
 import { renderApp, renderSearchResults, scrollRail } from './home.js';
@@ -23,6 +25,10 @@ let noticeTimer;
 let pendingPersist = Promise.resolve();
 let previousValue = '';
 let ready = false;
+let lastCatalogCheck = 0;
+let refreshingCatalog = false;
+let nativeProviderCatalog;
+let nativeBlenderCatalog;
 
 const translate = (en, ar) => viewer.locale === 'ar' ? ar : en;
 
@@ -45,9 +51,10 @@ function persist() {
   try { localStorage.setItem(storageKey, value); } catch { previousValue = ''; }
 }
 
-async function getCatalog() {
+async function getCatalog({ allowBundled = true } = {}) {
   const local = new URL('./data/catalog.json', document.baseURI);
-  const sources = native || import.meta.env.DEV ? [local] : [new URL('./api/catalog', document.baseURI), local];
+  const sources = native || import.meta.env.DEV ? [local] : [new URL('./api/catalog', document.baseURI)];
+  if (allowBundled && !native && !import.meta.env.DEV) sources.push(local);
   let error;
   for (const url of sources) {
     const timeout = new AbortController();
@@ -267,8 +274,48 @@ if (native) {
     else if (route.page !== 'home') go('home');
     else if (Capacitor.getPlatform() === 'android') void App.minimizeApp();
   });
-  void App.addListener('appStateChange', ({ isActive }) => { if (!isActive) persist(); });
+  void App.addListener('appStateChange', ({ isActive }) => {
+    if (isActive) void refreshCatalog();
+    else persist();
+  });
 }
+
+async function refreshCatalog() {
+  if (!ready || refreshingCatalog || document.visibilityState === 'hidden'
+    || Date.now() - lastCatalogCheck < CATALOG_REFRESH_MS) return;
+  refreshingCatalog = true;
+  try {
+    let next = await getCatalog({ allowBundled: false });
+    const feed = import.meta.env.VITE_KADR_CATALOG_URL;
+    if (native) {
+      await Promise.all([
+        feed && fetchCatalogFeed(feed).then((value) => { nativeProviderCatalog = value; })
+          .catch((error) => console.warn('KADR kept the last available provider catalog', error)),
+        fetchOpenMovies(next).then((value) => { nativeBlenderCatalog = value; })
+          .catch((error) => console.warn('KADR kept the last available Blender catalog', error)),
+      ]);
+      next = [nativeProviderCatalog, nativeBlenderCatalog].filter(Boolean).reduce(combineCatalogs, next);
+    }
+    if (JSON.stringify(next) !== JSON.stringify(catalog)) {
+      catalog = next;
+      if (!activePlayer && !route.detail) {
+        if (document.activeElement?.id === 'search-input') {
+          const results = app.querySelector('#search-results');
+          if (results) results.innerHTML = renderSearchResults({ catalog, ...viewer, query });
+        } else render();
+      }
+    }
+  } catch (error) {
+    console.warn('KADR kept the last available catalog', error);
+  } finally {
+    lastCatalogCheck = Date.now();
+    refreshingCatalog = false;
+  }
+}
+
+document.addEventListener('visibilitychange', () => { void refreshCatalog(); });
+window.addEventListener('online', () => { void refreshCatalog(); });
+setInterval(() => { void refreshCatalog(); }, 60_000);
 
 async function load() {
   app.innerHTML = `<p class="initial-status" role="status">${translate('Loading KADR…', 'جارٍ تحميل كادر…')}</p>`;
@@ -280,6 +327,8 @@ async function load() {
     route = routeFromHash(location.hash);
     ready = true;
     render();
+    if (native) void refreshCatalog();
+    else lastCatalogCheck = Date.now();
   } catch (error) {
     console.error('KADR could not load', error);
     app.innerHTML = `<div class="initial-status"><p role="alert">${translate('KADR couldn’t load the catalog.', 'تعذّر تحميل الكتالوج.')}</p><button type="button" data-action="retry">${translate('Try again', 'حاول مجددًا')}</button></div>`;
